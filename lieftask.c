@@ -9,7 +9,7 @@ void main()
 
 	float then;
 	float now;
-	printf("Введите стоrgregregergregregимость базовой корзины продуктов в рублях в прошлом году: ");
+	printf("Введите стоrgregregergregregewfewfweffwefимость базовой корзины продуктов в рублях в прошлом году: ");
 	scanf_s("%f", &then);
 	printf("Введите стоимость базовой корзины продуктов в рублях в настоящее время:");
 	scanf_s("%f", &now);
